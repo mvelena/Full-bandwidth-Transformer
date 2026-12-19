@@ -92,7 +92,7 @@ A useful follow-up experiment would compare FBT with a conventional Transformer 
 
 ## 8. Interactive demonstration
 
-[Open the GLU demonstration on slide 6](./index.html#slide6).
+[Open the interactive component](https://mvelena.github.io/Full-bandwidth-Transformer/interactive-component.html)
 
 The demonstration uses four hidden-state features and four embedding features. It shows how the learned projections, sigmoid function, and element-wise multiplication produce the fused input.
 
@@ -102,7 +102,7 @@ This is a simplified mathematical demonstration, not a trained language model. I
 
 ## 9. Technical resources and presentation
 
-Please see the [complete HTML presentation](./index.html) for all diagrams, figures, equations, original research pseudocode, and benchmark comparisons. It also includes the interactive demonstration and audience question.
+Please see the [complete HTML presentation](https://mvelena.github.io/Full-bandwidth-Transformer/) for all diagrams, figures, equations, original research pseudocode, and benchmark comparisons. It also includes the interactive demonstration and audience question.
 
 The presentation uses four Transformer layers for illustration; the experimental architecture in Appendix A of the paper has 24 layers.
 
