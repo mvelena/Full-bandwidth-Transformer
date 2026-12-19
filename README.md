@@ -2,7 +2,7 @@
 
 This repository is a learning resource based on the 2026 research paper *Full-bandwidth Transformer* by Xi Wang and colleagues. It explains how the proposed architecture improves the flow of information between consecutive token-generation steps.
 
-[Original research paper](https://arxiv.org/abs/2608.08888v2) | [Interactive presentation](./index.html)
+[Original research paper](https://arxiv.org/abs/2608.08888v2) | [Interactive presentation](https://mvelena.github.io/Full-bandwidth-Transformer/index.html)
 
 ## 1. Introduction
 
